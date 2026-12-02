@@ -219,8 +219,8 @@
     "validationPolicy": "annotated reports and daily publication; preserve unknowns and source dates"
   },
   "data_bundle": {
-    "id": "2026-11-23-4173c1c80121",
-    "date": "2026-11-23",
-    "sha256": "4173c1c80121a9f4464ced96c67adbbf002cfba51284b38e5fed3d2dec8cd203"
+    "id": "2026-12-02-efd375f6658b",
+    "date": "2026-12-02",
+    "sha256": "efd375f6658be65b6a065de1258ab4e382d24eb77a52eb53c6275264da1233f8"
   }
 }
